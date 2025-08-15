@@ -1,0 +1,118 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+/* .blank{
+    margin-top: 0px;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: left;
+    font-size: 20px;
+    display: flex;
+    justify-content: right;
+    list-style: none;
+    list-style-type: none;
+    border-radius: 10px;
+    
+
+} */
+
+/* a{ */
+    /* color:bisque; */
+    /* text-decoration: none;
+    padding: 10px 20px;
+} */
+
+
+/* from here */
+.head{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+nav{
+    flex: 1;
+    text-align: right;
+}
+
+nav ul{
+    display: inline-block;
+    list-style-type: none;
+}
+
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: blue;
+}
+
+/* to here */
+
+
+li:hover{
+    background-color: white;
+}
+.me{
+    margin-top: 100px;
+}
+form{
+    width: 600px;
+    margin-left: 350px;
+    padding: 25px;
+    border: 1px solid rgb(255, 247, 0);
+    border-radius: 20px;
+    background-color: burlywood;
+}
+label{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+input,select{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+.head{
+   text-align: center; 
+}
+.sub{
+    text-align: center;
+}
+
+ .foot{
+    background-color: black;
+    color: white;
+    padding:-50px;
+    margin: -10px;
+ }
+ body{
+    background-image: url(o.jpg);
+ }
+
+ .main{
+    display: flex;
+    text-align: center;
+ }
+ .main1{
+    width: 30%;
+ }
+
+.main2{
+    width: 30%;
+ }
+
+.main3{
+    width: 30%;
+ }
+.main3 ul{
+    list-style-type: none;
+}
+ 
+
